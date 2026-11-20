@@ -1,6 +1,6 @@
 {
   "version": "v23",
-  "exportedAt": "2026-11-09T08:12:50.999Z",
+  "exportedAt": "2026-11-20T15:33:30.488Z",
   "scores": {
     "do 10 sep-02:20-Patriots-Seahawks": {
       "home": "13",
@@ -541,6 +541,62 @@
     "ma 9 nov-02:20-Buccaneers-Bears": {
       "home": "27",
       "away": "24"
+    },
+    "vr 13 nov-02:15-Commanders-Giants": {
+      "home": "21",
+      "away": "24"
+    },
+    "zo 15 nov-15:30-Patriots-Lions": {
+      "home": "35",
+      "away": "10"
+    },
+    "zo 15 nov-19:00-Dolphins-Colts": {
+      "home": "24",
+      "away": "22"
+    },
+    "zo 15 nov-19:00-Bills-Jets": {
+      "home": "12",
+      "away": "31"
+    },
+    "zo 15 nov-19:00-Texans-Browns": {
+      "home": "27",
+      "away": "24"
+    },
+    "zo 15 nov-19:00-Jaguars-Titans": {
+      "home": "23",
+      "away": "40"
+    },
+    "zo 15 nov-19:00-Chiefs-Falcons": {
+      "home": "13",
+      "away": "35"
+    },
+    "zo 15 nov-19:00-Vikings-Packers": {
+      "home": "10",
+      "away": "30"
+    },
+    "zo 15 nov-19:00-Panthers-Saints": {
+      "home": "17",
+      "away": "20"
+    },
+    "zo 15 nov-22:05-Seahawks-Raiders": {
+      "home": "13",
+      "away": "21"
+    },
+    "zo 15 nov-22:25-49ers-Cowboys": {
+      "home": "40",
+      "away": "46"
+    },
+    "zo 15 nov-22:25-Rams-Cardinals": {
+      "home": "6",
+      "away": "34"
+    },
+    "ma 16 nov-02:20-Steelers-Bengals": {
+      "home": "38",
+      "away": "18"
+    },
+    "di 17 nov-02:15-Ravens-Chargers": {
+      "home": "23",
+      "away": "20"
     }
   },
   "doublersByWeek": {
@@ -597,6 +653,12 @@
       "Nick": "Chiefs",
       "Marco": "49ers",
       "Sjoerd": "Packers"
+    },
+    "10": {
+      "Tom": "Jaguars",
+      "Nick": "Ravens",
+      "Marco": "Bills",
+      "Sjoerd": "Seahawks"
     }
   },
   "lockedWeeks": {
@@ -608,7 +670,8 @@
     "6": true,
     "7": true,
     "8": true,
-    "9": true
+    "9": true,
+    "10": true
   },
   "bonusAnswers": {
     "0": {
