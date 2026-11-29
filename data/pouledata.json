@@ -1,6 +1,6 @@
 {
   "version": "v23",
-  "exportedAt": "2026-11-20T15:33:30.488Z",
+  "exportedAt": "2026-11-29T20:08:44.994Z",
   "scores": {
     "do 10 sep-02:20-Patriots-Seahawks": {
       "home": "13",
@@ -597,6 +597,82 @@
     "di 17 nov-02:15-Ravens-Chargers": {
       "home": "23",
       "away": "20"
+    },
+    "di 10 nov-02:15-Bills-Vikings": {
+      "home": "6",
+      "away": "23"
+    },
+    "vr 20 nov-02:15-Colts-Texans": {
+      "home": "26",
+      "away": "3"
+    },
+    "zo 22 nov-19:00-Saints-Bears": {
+      "home": "21",
+      "away": "13"
+    },
+    "zo 22 nov-19:00-Buccaneers-Lions": {
+      "home": "31",
+      "away": "21"
+    },
+    "zo 22 nov-19:00-Ravens-Panthers": {
+      "home": "35",
+      "away": "33"
+    },
+    "zo 22 nov-19:00-Dolphins-Bills": {
+      "home": "26",
+      "away": "9"
+    },
+    "zo 22 nov-19:00-Titans-Cowboys": {
+      "home": "51",
+      "away": "30"
+    },
+    "zo 22 nov-19:00-Cardinals-Chiefs": {
+      "home": "34",
+      "away": "7"
+    },
+    "zo 22 nov-22:25-Steelers-Eagles": {
+      "home": "19",
+      "away": "16"
+    },
+    "zo 22 nov-22:05-Jets-Chargers": {
+      "home": "24",
+      "away": "27"
+    },
+    "zo 22 nov-22:25-Raiders-Broncos": {
+      "home": "38",
+      "away": "24"
+    },
+    "zo 22 nov-19:00-Jaguars-Giants": {
+      "home": "23",
+      "away": "18"
+    },
+    "ma 23 nov-02:20-Vikings-49ers": {
+      "home": "35",
+      "away": "10"
+    },
+    "di 24 nov-02:15-Bengals-Commanders": {
+      "home": "22",
+      "away": "20"
+    },
+    "do 26 nov-02:00-Packers-Rams": {
+      "home": "26",
+      "away": "13"
+    },
+    "do 26 nov-19:00-Bears-Lions": {
+      "home": "35",
+      "away": "39"
+    },
+    "do 26 nov-22:30-Eagles-Cowboys": {
+      "home": "38",
+      "away": "39"
+    },
+    "vr 27 nov-02:20-Chiefs-Bills": {
+      "home": "13",
+      "away": "10"
+    },
+    "vr 27 nov-21:00-Broncos-Steelers": {
+      "home": "27",
+      "away": "5"
     }
   },
   "doublersByWeek": {
@@ -659,6 +735,18 @@
       "Nick": "Ravens",
       "Marco": "Bills",
       "Sjoerd": "Seahawks"
+    },
+    "11": {
+      "Tom": "Jaguars",
+      "Nick": "Chiefs",
+      "Marco": "Bears",
+      "Sjoerd": "Broncos"
+    },
+    "12": {
+      "Tom": "Jaguars",
+      "Nick": "Bengals",
+      "Marco": "Vikings",
+      "Sjoerd": "Broncos"
     }
   },
   "lockedWeeks": {
@@ -670,8 +758,10 @@
     "6": true,
     "7": true,
     "8": true,
-    "9": true,
-    "10": true
+    "9": false,
+    "10": true,
+    "11": true,
+    "12": true
   },
   "bonusAnswers": {
     "0": {
