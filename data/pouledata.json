@@ -1,6 +1,6 @@
 {
   "version": "v23",
-  "exportedAt": "2026-11-29T20:08:44.994Z",
+  "exportedAt": "2026-12-13T19:13:38.249Z",
   "scores": {
     "do 10 sep-02:20-Patriots-Seahawks": {
       "home": "13",
@@ -673,6 +673,106 @@
     "vr 27 nov-21:00-Broncos-Steelers": {
       "home": "27",
       "away": "5"
+    },
+    "zo 29 nov-19:00-Ravens-Texans": {
+      "home": "26",
+      "away": "23"
+    },
+    "zo 29 nov-19:00-Giants-Colts": {
+      "home": "30",
+      "away": "34"
+    },
+    "zo 29 nov-19:00-Raiders-Browns": {
+      "home": "13",
+      "away": "16"
+    },
+    "zo 29 nov-19:00-Saints-Bengals": {
+      "home": "19",
+      "away": "9"
+    },
+    "zo 29 nov-19:00-Dolphins-Jets": {
+      "home": "23",
+      "away": "12"
+    },
+    "zo 29 nov-19:00-Falcons-Vikings": {
+      "home": "28",
+      "away": "14"
+    },
+    "zo 29 nov-22:05-Titans-Jaguars": {
+      "home": "37",
+      "away": "20"
+    },
+    "zo 29 nov-22:25-Seahawks-49ers": {
+      "home": "20",
+      "away": "17"
+    },
+    "zo 29 nov-22:25-Commanders-Cardinals": {
+      "home": "17",
+      "away": "27"
+    },
+    "ma 30 nov-02:20-Patriots-Chargers": {
+      "home": "10",
+      "away": "35"
+    },
+    "di 1 dec-02:15-Panthers-Buccaneers": {
+      "home": "20",
+      "away": "38"
+    },
+    "vr 4 dec-02:15-Chiefs-Rams": {
+      "home": "10",
+      "away": "17"
+    },
+    "zo 6 dec-19:00-Jaguars-Bears": {
+      "home": "27",
+      "away": "9"
+    },
+    "zo 6 dec-19:00-Commanders-Titans": {
+      "home": "27",
+      "away": "20"
+    },
+    "zo 6 dec-19:00-49ers-Giants": {
+      "home": "23",
+      "away": "33"
+    },
+    "zo 6 dec-19:00-Lions-Falcons": {
+      "home": "12",
+      "away": "20"
+    },
+    "zo 6 dec-19:00-Bengals-Browns": {
+      "home": "27",
+      "away": "10"
+    },
+    "zo 6 dec-19:00-Chargers-Buccaneers": {
+      "home": "20",
+      "away": "12"
+    },
+    "zo 6 dec-19:00-Packers-Saints": {
+      "home": "20",
+      "away": "33"
+    },
+    "zo 6 dec-22:05-Dolphins-Broncos": {
+      "home": "41",
+      "away": "10"
+    },
+    "zo 6 dec-22:05-Eagles-Cardinals": {
+      "home": "39",
+      "away": "38"
+    },
+    "di 8 dec-02:20-Cowboys-Seahawks": {
+      "home": "36",
+      "away": "10"
+    },
+    "ma 7 dec-02:20-Texans-Steelers": {
+      "home": "13",
+      "away": "10"
+    },
+    "zo 6 dec-22:25-Bills-Patriots": {
+      "home": "26",
+      "away": "24"
+    },
+    "zo 6 dec-22:25-Panthers-Vikings": {
+      "home": "30",
+      "away": "17"
     }
   },
   "doublersByWeek": {
@@ -747,6 +847,18 @@
       "Nick": "Bengals",
       "Marco": "Vikings",
       "Sjoerd": "Broncos"
+    },
+    "13": {
+      "Tom": "Lions",
+      "Nick": "Bengals",
+      "Marco": "Bills",
+      "Sjoerd": "Broncos"
+    },
+    "14": {
+      "Tom": "Lions",
+      "Nick": "Raiders",
+      "Marco": "Bears",
+      "Sjoerd": "Broncos"
     }
   },
   "lockedWeeks": {
@@ -761,7 +873,9 @@
     "9": false,
     "10": true,
     "11": true,
-    "12": true
+    "12": true,
+    "13": true,
+    "14": true
   },
   "bonusAnswers": {
     "0": {
